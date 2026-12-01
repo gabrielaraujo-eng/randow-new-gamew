@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Randow New Game — RNG Chest Game</title>
+  <desc id="desc">Banner promocional do jogo com um baú dimensional, emblemas de raridade e partículas.</desc>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="43%" r="75%"><stop offset="0" stop-color="#28204f"/><stop offset=".5" stop-color="#100d24"/><stop offset="1" stop-color="#080911"/></radialGradient>
+    <linearGradient id="gold" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#7b4b16"/><stop offset=".48" stop-color="#f0b84f"/><stop offset="1" stop-color="#fff0a5"/></linearGradient>
+    <linearGradient id="lid" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#38204d"/><stop offset="1" stop-color="#b25cff"/></linearGradient>
+    <linearGradient id="beam" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#fff3b0" stop-opacity=".9"/><stop offset="1" stop-color="#7df0ff" stop-opacity="0"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="16" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="4"/></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <path d="M800 0 714 320 786 405 700 560 800 900 900 560 814 405 886 320Z" fill="#7df0ff" opacity=".06" filter="url(#soft)"/>
+  <g opacity=".75" fill="#fff3b0">
+    <circle cx="210" cy="180" r="3"/><circle cx="330" cy="390" r="4"/><circle cx="1260" cy="170" r="3"/><circle cx="1380" cy="420" r="4"/><circle cx="1110" cy="690" r="3"/><circle cx="450" cy="690" r="3"/>
+  </g>
+  <g transform="translate(800 415)" filter="url(#glow)">
+    <ellipse cx="0" cy="255" rx="260" ry="30" fill="#000" opacity=".5"/>
+    <path d="M-250 8 0 120 250 8 250 190 0 310-250 190Z" fill="#4b2c20" stroke="#0b0916" stroke-width="12" stroke-linejoin="round"/>
+    <path d="M0 120 250 8 250 190 0 310Z" fill="#2a1724" stroke="#0b0916" stroke-width="12"/>
+    <path d="M-250 8 0-108 250 8 0 120Z" fill="#29152f" stroke="#0b0916" stroke-width="12"/>
+    <path d="M-250-40 0-158 250-40 0 78Z" fill="url(#lid)" stroke="#0b0916" stroke-width="12"/>
+    <path d="M-120-42 0-101 120-42 0 17Z" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="4"/>
+    <path d="M-55 8 55 8 160-430-160-430Z" fill="url(#beam)" opacity=".52"/>
+    <circle cx="0" cy="20" r="29" fill="#fff3b0" stroke="#0b0916" stroke-width="8"/>
+    <path d="M-250 8 0 120 250 8" fill="none" stroke="#ffc861" stroke-width="5" opacity=".8"/>
+  </g>
+  <g stroke="#7df0ff" stroke-width="7" fill="#7df0ff" opacity=".9">
+    <polygon points="330,250 370,330 290,330"/><polygon points="1270,250 1310,330 1230,330"/>
+  </g>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="800" y="108" fill="#fff3b0" font-size="30" font-weight="700" letter-spacing="9">RNG · BAÚS · RARIDADES</text>
+    <text x="800" y="760" fill="#ece6d3" font-size="88" font-weight="900" letter-spacing="2">RANDOW NEW GAMEW</text>
+    <text x="800" y="820" fill="#8a8fa6" font-size="28" letter-spacing="5">ABRA. EVOLUA. ASCENDA.</text>
+  </g>
+  <g transform="translate(420 470)"><polygon points="0,-54 51,-27 51,27 0,54 -51,27 -51,-27" fill="#14f1c0" fill-opacity=".18" stroke="#14f1c0" stroke-width="4"/><circle r="15" fill="#14f1c0"/></g>
+  <g transform="translate(1180 470)"><polygon points="0,-54 51,-27 51,27 0,54 -51,27 -51,-27" fill="#ff3df0" fill-opacity=".18" stroke="#ff3df0" stroke-width="4"/><circle r="15" fill="#ff3df0"/></g>
+</svg>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <title>Randow New Gamew — Jogo de RNG e Baús</title>
+    <meta name="description" content="Abra baús, descubra relíquias raras, compre upgrades e faça Ascensões neste jogo de RNG gratuito para navegador.">
+    <meta name="keywords" content="Randow New Gamew, jogo RNG, abertura de baús, raridades, jogo de navegador, HTML5">
+    <meta name="author" content="Gabriel Lúcio de Araújo">
+    <meta name="theme-color" content="#0a0714">
+    <link rel="canonical" href="https://gabrielaraujo-eng.github.io/randow-new-gamew/">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Randow New Gamew">
+    <meta property="og:title" content="Randow New Gamew — Jogo de RNG e Baús">
+    <meta property="og:description" content="Abra baús dimensionais, encontre raridades extremas e evolua com upgrades e Ascensões.">
+    <meta property="og:url" content="https://gabrielaraujo-eng.github.io/randow-new-gamew/">
+    <meta property="og:image" content="https://gabrielaraujo-eng.github.io/randow-new-gamew/assets/randow-new-game-banner.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Randow New Gamew — Jogo de RNG e Baús">
+    <meta name="twitter:description" content="Um jogo de sorte, coleção, upgrades e Ascensão para navegador.">
+    <meta name="twitter:image" content="https://gabrielaraujo-eng.github.io/randow-new-gamew/assets/randow-new-game-banner.png">
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"VideoGame","name":"Randow New Gamew","description":"Jogo de RNG e abertura de baús para navegador, com raridades, coleção, upgrades e Ascensão.","author":{"@type":"Person","name":"Gabriel Lúcio de Araújo","url":"https://github.com/gabrielaraujo-eng"},"genre":["RNG game","Collection game","Idle game"],"gamePlatform":"Web browser","applicationCategory":"Game","operatingSystem":"Any","inLanguage":"pt-BR"}
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Rubik:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <canvas id="fx"></canvas>
+    <header><div class="logo">Randow<i></i>NewGamew <small>v1.3</small></div>
+      <div class="hud"><span id="coins" class="coin"></span><span id="lvl"></span></div>
+      <div class="xp"><i id="xpb"></i></div>
+    </header>
+    <main id="app"></main>
+    <nav id="nav"></nav>
+    <div id="rv" class="rv" hidden></div><div id="md" class="rv md" hidden></div><div id="toasts"></div>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
