@@ -79,7 +79,8 @@ stats(){const S=E.S;const kv=[['Baús abertos',S.opens],['Itens encontrados',S.i
  return `<h2>Estatísticas</h2><div class="kv">${kv.map(([a,b])=>`<div>${a}<b>${b}</b></div>`).join('')}</div>
  <h2 style="margin-top:14px">Recordes</h2><div class="panel">${S.rec.slice(0,8).map(r=>`<div class="row" ${col(BY[r.id].r)}><span style="color:var(--c)">${BY[r.id].n}</span><span class="dim">${oddsT(r.p)} · baú nº ${r.at.toLocaleString('pt-BR')}</span></div>`).join('')||'<span class="dim">Encontre algo mais raro que 1 em 100.000.</span>'}</div>
  <h2>Configurações</h2><div class="panel"><div class="row" style="flex-wrap:wrap"><button class="b" data-a="set" data-id="fast">Animações rápidas: ${S.set.fast?'ligado':'desligado'}</button><button class="b" data-a="set" data-id="skip">Pular animações: ${S.set.skip?'ligado':'desligado'}</button><button class="b" data-a="set" data-id="snd">Som: ${S.set.snd?'ligado':'desligado'}</button></div>
- <div style="margin-top:10px"><button class="b bad" data-a="rst">Resetar progresso</button></div><div class="dim" style="margin-top:8px">O progresso é salvo automaticamente neste navegador.</div></div>`}};
+ <div style="margin-top:10px"><button class="b bad" data-a="rst">Resetar progresso</button></div><div class="dim" style="margin-top:8px">O progresso é salvo automaticamente neste navegador.</div></div>
+ <h2>Créditos</h2><div class="panel"><div class="dim">Criado por</div><h3 style="margin-top:4px">Gabriel Lúcio de Araújo</h3><div class="dim">Randow New Gamew · versão v1.3</div></div>`}};
 function go(t){tab=t;app.innerHTML=V[t]();$('#nav').innerHTML=TABS.map(([k,n])=>`<button class="${k==t?'on':''}" data-t="${k}">${n}</button>`).join('');head();
  const s=$('#q');if(s)s.oninput=e=>{q=e.target.value;const p=e.target.selectionStart;go('bag');const n=$('#q');n.focus();n.setSelectionRange(p,p)};
  const so=$('#so');if(so)so.onchange=e=>{sort=e.target.value;go('bag')}}
