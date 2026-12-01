@@ -52,7 +52,9 @@ style.css                          interface responsiva e efeitos visuais
 assets/randow-new-game-banner.png  banner promocional do projeto
 assets/favicon.svg                 ícone do navegador
 .github/workflows/pages.yml        publicação no GitHub Pages
-versoes-antigas/                   versões arquivadas do protótipo
+versoes-antigas/RandowNewGamew-v1.0.zip  versão arquivada v1.0
+versoes-antigas/RandowNewGamew-v1.1.zip  versão arquivada v1.1
+versoes-antigas/RandowNewGamew-v1.2.zip  versão arquivada v1.2
 ```
 
 ## Privacidade
