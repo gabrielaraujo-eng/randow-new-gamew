@@ -8,7 +8,6 @@
 ![Languages Count](https://img.shields.io/github/languages/count/gabrielaraujo-eng/randow-new-gamew)
 ![Code Size](https://img.shields.io/github/languages/code-size/gabrielaraujo-eng/randow-new-gamew)
 ![Repository Size](https://img.shields.io/github/repo-size/gabrielaraujo-eng/randow-new-gamew)
-![Link Checker](https://github.com/gabrielaraujo-eng/randow-new-gamew/actions/workflows/link-checker.yml/badge.svg)
 ![Deploy Status](https://github.com/gabrielaraujo-eng/randow-new-gamew/actions/workflows/pages.yml/badge.svg)
 
 **[▶ Jogar Randow New Gamew](https://gabrielaraujo-eng.github.io/randow-new-gamew/)** · **[Ver o código no GitHub](https://github.com/gabrielaraujo-eng/randow-new-gamew)**
