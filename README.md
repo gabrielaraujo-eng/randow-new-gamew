@@ -3,6 +3,7 @@
 ![Banner promocional do Randow New Gamew](assets/randow-new-game-banner.png)
 
 > Jogo de RNG e abertura de baús criado por [Gabriel Lúcio de Araújo](https://github.com/gabrielaraujo-eng).
+![Repository Size](https://img.shields.io/github/repo-size/gabrielaraujo-eng/randow-new-gamew)
 
 **[▶ Jogar Randow New Gamew](https://gabrielaraujo-eng.github.io/randow-new-gamew/)** · **[Ver o código no GitHub](https://github.com/gabrielaraujo-eng/randow-new-gamew)**
 
